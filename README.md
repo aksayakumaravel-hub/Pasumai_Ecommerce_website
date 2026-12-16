@@ -1,1 +1,1 @@
-
+Pasumai Integrated Farm is a web-based platform combining organic e-commerce, cottage booking, party hall, and conference hall reservations. It enables users to buy fresh farm products and book eco-friendly stays and event spaces through a simple, responsive, and user-friendly system with smooth navigation and secure transactions.
